@@ -1,6 +1,6 @@
 {
   "name": "arca-comprobantes",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Reglas de comprobantes electrónicos ARCA/AFIP sin dependencias: condición IVA del receptor (RG 5.616), clase de comprobante, QR y CUIT.",
   "keywords": [
     "arca",
