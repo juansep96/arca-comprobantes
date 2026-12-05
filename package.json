@@ -50,5 +50,13 @@
     "tsup": "^9.0.0",
     "typescript": "^5.9.3",
     "vitest": "^5.1.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juansep96/arca-comprobantes.git"
+  },
+  "homepage": "https://github.com/juansep96/arca-comprobantes#readme",
+  "bugs": {
+    "url": "https://github.com/juansep96/arca-comprobantes/issues"
   }
 }
